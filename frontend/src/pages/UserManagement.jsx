@@ -366,7 +366,10 @@ const UserManagement = () => {
               </p>
               
               <div className="mb-4">
-                <label className="block text-sm font-medium mb-1">Secret Password *</label>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="block text-sm font-medium">Secret Password *</label>
+                  <span className="text-xs bg-yellow-100 text-yellow-700 border border-yellow-300 rounded px-2 py-0.5 font-mono">demo: secret123</span>
+                </div>
                 <input
                   type="password"
                   value={secretPassword}
@@ -919,7 +922,10 @@ const UserManagement = () => {
             </p>
             
             <div className="mb-4">
-              <label className="block text-sm font-medium mb-1">Secret Password *</label>
+              <div className="flex items-center justify-between mb-1">
+                <label className="block text-sm font-medium">Secret Password *</label>
+                <span className="text-xs bg-yellow-100 text-yellow-700 border border-yellow-300 rounded px-2 py-0.5 font-mono">demo: secret123</span>
+              </div>
               <input
                 type="password"
                 value={actionSecretPassword}
